@@ -1,3 +1,5 @@
+# Présentation du plugin et configuration
+
 LastCommentExtended est un widget pour Dotclear 2.
 Il permet d'afficher les derniers commentaires sur le blog, et d'affiner sa présentation.
 Il est ainsi possible de fixer :
