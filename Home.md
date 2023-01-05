@@ -11,7 +11,9 @@ Il est ainsi possible de fixer :
 
 ![widget de présentation LCE, réglages par défaut](http://brol.info/public/images/git/lce.jpg)
 
-Par défaut, le format d'affichage du widget est : `<a href="%5$s" title="%4$s">%2$s - %3$s<br/>%1$s</a>`, mais vous pouvez le modifier à votre convenance. Vous pouvez également entourer certaines parties du code avec des span afin de régler l'affichage via la css de votre thème.
+Par défaut, le format d'affichage du widget est 
+![lce2](https://user-images.githubusercontent.com/5787951/210687309-b961d9cf-0c16-4981-8ff3-e7e9dfdb305d.jpg)
+: `<a href="%5$s" title="%4$s">%2$s - %3$s<br/>%1$s</a>`, mais vous pouvez le modifier à votre convenance. Vous pouvez également entourer certaines parties du code avec des span afin de régler l'affichage via la css de votre thème.
 
 Exemple : je veux que l'affichage des commentaires soit sur trois lignes. La première (en rouge) est composée de la date - heure - nom de l'auteur. En deuxième ligne, le titre (limité aux 40 premiers caractères) du billet ayant eu ce commentaire. En troisième ligne (en vert), les 80 premiers caractères du commentaire. Les options du widget seront à régler comme suit :
 * longueur maximale du titre du commentaire : 40
